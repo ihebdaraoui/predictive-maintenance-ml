@@ -45,8 +45,6 @@ Feature importance was computed from the tree-based models to identify which sen
 ```text
 predictive-maintenance-ml/
 ├── predictive_maintenance_xgboost.ipynb   # Data preparation, training and evaluation (Google Colab)
-├── maintenance_model_xgboost.pkl          # Trained XGBoost model (saved with joblib)
-├── model_columns.pkl                      # Feature names expected by the model
 └── README.md
 ```
 
